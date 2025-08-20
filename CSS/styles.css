@@ -1,0 +1,377 @@
+:root {
+    --bg: #2e2d2d;
+    --background: #000;
+    --main: rgb(223, 146, 3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--background);
+}
+
+section {
+    max-width: 1000px;
+    margin: 0 auto 1rem;
+}
+
+header {
+    background-color: var(--bg);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+}
+
+header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+}
+
+nav a {
+    display: inline-block;
+    transition: .3s ease-in-out;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: var(--main);
+    border-bottom: 2px solid var(--main);
+    transform: scale(1.1);
+    transition: .3s ease-in-out;
+}
+
+nav a:not(:last-child) {
+    margin-right: 1.1rem;
+}
+
+.logo {
+    border: none;
+    box-shadow: 5px 5px 10px black;
+    border-radius: 50%;
+    width: 5rem;
+    height: 5rem;
+}
+
+.logo img {
+    width: 5rem;
+    border: none;
+
+}
+
+.icons img {
+    width: 24px;
+    height: 24px;
+    transition: .3s ease-in-out;
+}
+
+.icons img:not(:last-child) {
+    margin-right: .5rem;
+}
+
+.icons img:hover {
+    transform: scale(1.1);
+    transition: .3s ease-in-out;
+}
+
+.home {
+    background-image: url("/img/background4.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.home section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.content {
+    max-width: 50rem;
+}
+
+.content h2 {
+    font-size: 4rem;
+    text-shadow: 5px 5px 10px black;
+    margin-bottom: 2rem;
+}
+
+.content p {
+    text-shadow: 5px 5px 15px black;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 10px 30px;
+    background-color: var(--main);
+    border-radius: 1rem;
+    border: 0;
+    font-size: 1.3rem;
+    letter-spacing: .1rem;
+    transition: .3s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.05);
+    /* transition: .3s ease-in-out; */
+}
+
+.title {
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--main);
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.about {
+    margin: 1rem auto;
+}
+
+.left img {
+    border-radius: 1rem;
+    width: 25rem;
+}
+
+.left {
+    display: flex;
+    gap: 1rem;
+
+}
+
+.left .content p {
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.content-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 1rem;
+    margin: 1rem auto;
+}
+
+.content-box .box {
+    border: 1px solid rgba(255, 255, 255, .2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 3rem 0;
+    border-radius: 1rem;
+    transition: .3s ease-in-out;
+}
+
+.menu .content-box .box:hover {
+    background-color: #fff;
+}
+
+.menu .content-box .box:hover>* {
+    color: #000;
+    transition: .3s ease-in-out;
+}
+
+.content-box .box span {
+    color: var(--main);
+    font-size: .7rem;
+    text-decoration: line-through;
+}
+
+.content-box .box .menu-item {
+    width: 7rem;
+    border-radius: 1rem;
+    margin-bottom: .5rem;
+    box-shadow: 2px 2px 5px rgb(22, 22, 22);
+}
+
+.content-box .box .price {
+    margin: .5rem 0;
+}
+
+.content-box .box .preview-paragraph {
+    font-size: .8rem;
+    width: 18rem;
+    margin: 1rem auto;
+    line-height: 1.5;
+}
+
+.content-box .box .person {
+    border-radius: .5rem;
+}
+
+.content-box .box .comment {
+    margin-top: -20px;
+}
+
+.preview .content-box .box h4 {
+    margin: .5rem auto;
+}
+
+.address {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    padding: 1rem 0;
+    text-align: center;
+}
+
+footer p {
+    text-shadow: 2px 2px 5px black;
+}
+
+footer p span {
+    color: var(--main);
+}
+
+/* Responsividade mobile */
+@media screen and (min-width:320px) and (max-width:767px) {
+    body {
+        width: 100%;
+        padding: 0 2%;
+    }
+
+    section:not(:first-child) {
+        margin: 3rem auto;
+    }
+
+    header {
+        padding: 0 2%;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    .logo {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .logo img {
+        width: 3rem;
+    }
+
+    .content h2 {
+        font-size: 1.5rem;
+    }
+
+    .home {
+        margin-top: 2.5rem;
+        padding: 4%;
+    }
+
+    button {
+        font-size: 1rem;
+        letter-spacing: .05rem;
+    }
+
+    .left {
+        flex-direction: column;
+    }
+
+    .left img {
+        width: 100%;
+    }
+
+    .content-box {
+        grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    }
+
+    section iframe {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+    body {
+        width: 100%;
+        padding: 0 2%;
+    }
+
+    section:not(:first-child) {
+        margin: 3rem auto;
+    }
+
+    header {
+        padding: 0 2%;
+    }
+
+    nav a {
+        font-size: 1.5rem;
+    }
+
+    .home {
+        padding: 0 4%;
+    }
+
+    .left {
+        flex-direction: column;
+    }
+
+    .left img {
+        width: 100%;
+    }
+
+    .content p {
+        font-size: 1.5rem;
+        text-shadow: none;
+    }
+
+    .content-box {
+        grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    }
+
+    .content-box .box span {
+        font-size: 1.1rem;
+    }
+
+    .content-box .box .menu-item {
+        width: 10rem;
+        margin-bottom: .7rem;
+    }
+
+    .content-box .box h4 {
+        font-size: 1.5rem;
+        text-shadow: 2px 2px 3px black;
+    }
+
+    .content-box .box .price {
+        margin: .5rem 0;
+        font-size: 1.5rem;
+    }
+
+    .content-box .box .preview-paragraph {
+        font-size: 1.2rem;
+        margin: 1rem auto;
+        text-shadow: 2px 2px 3px black;
+    }
+
+    .content-box .box .person {
+        border-radius: .5rem;
+        width: 10rem;
+    }
+
+    section iframe {
+        width: 100%;
+    }
+
+    footer p {
+        font-size: 1.3rem;
+        text-shadow: none;
+    }
+}
